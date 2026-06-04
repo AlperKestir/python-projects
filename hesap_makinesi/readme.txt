@@ -1,0 +1,1 @@
+başlangıç için basit bir hesap makinesi
