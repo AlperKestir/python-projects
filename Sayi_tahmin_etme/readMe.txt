@@ -1,0 +1,1 @@
+Basit bir sistemin seçtiği rastgele sayıyı tahmin etme oyunu
