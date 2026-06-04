@@ -1,0 +1,1 @@
+3 seferde şifrenizi doğru girmeniz gereken aksi takdirde hesabınızın kilitlendiği mesajını veren mini uygulama
