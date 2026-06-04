@@ -1,0 +1,1 @@
+girdiğiniz sayının asal olup olmadığını söyleyen mini uygulama
